@@ -14,9 +14,9 @@ Recruiters, hiring managers and engineers evaluating AI governance, enablement a
 3. **Projects table.** Name, one-sentence description, test count. Each links to its repo.
 4. **How I build.** Four short principles a reader can check against the repos.
 5. **Where my work fits.** Three areas. Only one has public proof, and the table says so rather than implying otherwise.
-6. **Next.** What is planned, labelled as planned.
 
 ## Principles
+- **Only finished work.** No planned, in-progress or "working toward" items. A project appears when it is public and tested.
 - **Proof before claims.** The first thing after the statement is something inspectable.
 - **Honest gaps.** Areas without code say "experience, not code."
 - **Short.** Under about 45 lines. A longer profile hides the proof.

@@ -11,7 +11,8 @@ This repo is a GitHub profile README plus the docs that explain how it is kept h
 3. **Claims match the repos.** Say a project does something only if its README does. Say what it doesn't do in the same breath where that matters.
 4. **No unverified claims about experience.** Don't add titles, team counts, outcomes or credentials. Those are added only when the owner supplies the exact wording.
 5. **No secrets.** Never write a token, key or password into any file.
-6. **Education and portfolio work only.** Keep the disclaimer. Don't add anything that reads as financial, legal or compliance advice.
+6. **Promote only finished work.** No planned, in-progress or "working toward" items, and no courses or credentials still in progress.
+7. **Education and portfolio work only.** Keep the disclaimer. Don't add anything that reads as financial, legal or compliance advice.
 
 ## Check before you finish
 ```bash

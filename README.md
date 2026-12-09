@@ -27,10 +27,4 @@ Everything below is a personal project. None of it is a claim about production u
 | **Adopt** | Helping teams start using AI: training and shared tools | Experience, not code. Happy to talk it through. |
 | **Deliver** | Scrum and Kanban delivery work | Experience, not code. Happy to talk it through. |
 
-## Next
-
-- A write-up mapping a set of working rules for AI agents to the NIST AI RMF functions.
-- A lessons loop: capture what went wrong, score it, promote it to a rule.
-- An evidence ledger that traces claims back to proof.
-
 Education and portfolio work only. Nothing here is financial, legal or compliance advice.

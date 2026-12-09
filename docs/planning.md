@@ -1,16 +1,13 @@
 # Planning
 
-## Roadmap
-Projects are added to the profile when their repo is public and its tests pass.
-
+## Published
 | Item | Status |
 |---|---|
 | skill-gate | Published |
 | papertrader | Published |
 | agent-guardrails (APM package) | Published |
-| lessons-loop | Planned |
-| Evidence ledger | Planned |
-| Mapping of agent working rules to the NIST AI RMF functions | Planned |
+
+The profile lists only finished, public work. Projects are added when their repo is public and its tests pass.
 
 ## Definition of done for a change
 - Tests pass.
@@ -18,5 +15,6 @@ Projects are added to the profile when their repo is public and its tests pass.
 - Nothing in `docs/security.md` under "must never appear" is present.
 
 ## Out of scope
+- Anything planned, in progress or "working toward". Only finished work is promoted.
 - Stats widgets and badges that call third-party services.
 - Claims about results that haven't been measured.

@@ -13,7 +13,7 @@ class Profile(unittest.TestCase):
         self.assertGreater(len(README.strip()), 200)
 
     def test_required_sections(self):
-        for h in ("## Projects", "## How I build", "## Next"):
+        for h in ("## Projects", "## How I build"):
             self.assertIn(h, README)
 
     def test_relative_links_resolve(self):
