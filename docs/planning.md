@@ -7,6 +7,7 @@
 | papertrader | Published |
 | agent-guardrails (APM package) | Published |
 | lessons-loop | Published |
+| ai-rmf-agent-rules | Published |
 
 The profile lists only finished, public work. Projects are added when their repo is public and its tests pass.
 
