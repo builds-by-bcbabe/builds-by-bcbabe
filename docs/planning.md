@@ -7,6 +7,7 @@ Projects are added to the profile when their repo is public and its tests pass.
 |---|---|
 | skill-gate | Published |
 | papertrader | Published |
+| agent-guardrails (APM package) | Published |
 | lessons-loop | Planned |
 | Evidence ledger | Planned |
 | Mapping of agent working rules to the NIST AI RMF functions | Planned |
