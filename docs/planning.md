@@ -6,6 +6,7 @@
 | skill-gate | Published |
 | papertrader | Published |
 | agent-guardrails (APM package) | Published |
+| lessons-loop | Published |
 
 The profile lists only finished, public work. Projects are added when their repo is public and its tests pass.
 

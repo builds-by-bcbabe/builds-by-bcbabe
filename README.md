@@ -11,6 +11,7 @@ Everything below is a personal project. None of it is a claim about production u
 | [papertrader](https://github.com/builds-by-bcbabe/papertrader) | A paper-money trading agent where the AI proposes and plain code decides. Hard limits that config can tighten but never loosen, a paper-only broker client, a kill switch. No returns are claimed. | 30 |
 | [skill-gate](https://github.com/builds-by-bcbabe/skill-gate) | A checker that stops an agent skill from leaking secrets or personal data before it is shared, plus a hook that blocks an agent from writing a secret into a file. Standard library only. | 11 |
 | [agent-guardrails](https://github.com/builds-by-bcbabe/agent-guardrails) | An [APM](https://github.com/microsoft/apm) package that installs the scanner, a pre-write secrets hook, two PR skills and a PR review reminder hook into a coding agent with one command. The secrets hook can block a write; the review hook only reminds. | 31 |
+| [lessons-loop](https://github.com/builds-by-bcbabe/lessons-loop) | Turns the corrections you type to a coding agent into reviewed rules, skills or workflows: capture, score repeats, draft, then you approve. Nothing changes without your approval. | 17 |
 
 ## How I build
 
